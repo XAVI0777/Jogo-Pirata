@@ -54,7 +54,7 @@ animations = [{
 }]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_urg1r"]
-size = Vector2(30, 15)
+size = Vector2(30, 23.5)
 
 [node name="Bau" type="StaticBody2D" groups=["inimigo"]]
 collision_layer = 2
@@ -73,8 +73,9 @@ sprite_frames = SubResource("SpriteFrames_xgeab")
 animation = &"open"
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="."]
-position = Vector2(1, 0.5)
+position = Vector2(1, 4.25)
 shape = SubResource("RectangleShape2D_urg1r")
+disabled = true
 
 [node name="Timer" type="Timer" parent="."]
 

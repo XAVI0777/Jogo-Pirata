@@ -29,7 +29,7 @@
 [ext_resource type="Texture2D" uid="uid://dm8u3aqrvaw4c" path="res://Assetis/The Crusty Crew/Sprites/Crabby/02-Run/Run 06.png" id="28_khqg3"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_nbeu0"]
-size = Vector2(19, 30)
+size = Vector2(38, 28.5)
 
 [sub_resource type="Animation" id="Animation_iuda8"]
 length = 0.001
@@ -162,7 +162,7 @@ collision_mask = 5
 script = ExtResource("1_4cohr")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="."]
-position = Vector2(8.5, -6)
+position = Vector2(7, -10.75)
 shape = SubResource("RectangleShape2D_nbeu0")
 
 [node name="Sprite2D" type="Sprite2D" parent="."]
@@ -178,7 +178,7 @@ autoplay = "run"
 
 [node name="Ray" type="RayCast2D" parent="."]
 position = Vector2(0, -4)
-target_position = Vector2(-22, 0)
+target_position = Vector2(-40, 25)
 collision_mask = 6
 
 [node name="AttackArea" type="Area2D" parent="."]

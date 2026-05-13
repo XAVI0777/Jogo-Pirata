@@ -1,4 +1,4 @@
-[gd_scene load_steps=19 format=4 uid="uid://2urcwxjbp2ox"]
+[gd_scene load_steps=20 format=4 uid="uid://2urcwxjbp2ox"]
 
 [ext_resource type="PackedScene" uid="uid://c5kd0c7pcme57" path="res://Cenas/player.tscn" id="1_70qph"]
 [ext_resource type="Texture2D" uid="uid://den7ckw851fc7" path="res://Assetis/Palm Tree Island/Sprites/Terrain/Terrain (32x32).png" id="2_k1gy7"]
@@ -14,6 +14,7 @@
 [ext_resource type="Texture2D" uid="uid://b4bn620wficc5" path="res://ASSETS 2/Sprites/7-Objects/12-Other Objects/Barrel.png" id="12_10fst"]
 [ext_resource type="Texture2D" uid="uid://c8mrselnd3n0r" path="res://ASSETS 2/Sprites/7-Objects/12-Other Objects/Table.png" id="13_p3kr7"]
 [ext_resource type="Texture2D" uid="uid://dp48evh1ko8ur" path="res://ASSETS 2/Sprites/7-Objects/12-Other Objects/Red Bottle.png" id="14_powp0"]
+[ext_resource type="PackedScene" uid="uid://bh2nmyba6o83" path="res://Cenas/boss.tscn" id="15_p3kr7"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_u30cq"]
 size = Vector2(3921, 36.5)
@@ -453,7 +454,7 @@ scale = Vector2(1, 0.953125)
 [node name="ParallaxBackground" parent="." instance=ExtResource("6_efelf")]
 
 [node name="Inimigo" parent="." instance=ExtResource("7_u30cq")]
-position = Vector2(1133, 179)
+position = Vector2(779, 182)
 
 [node name="Inimigo2" parent="." instance=ExtResource("7_u30cq")]
 position = Vector2(2240, 272)
@@ -471,10 +472,10 @@ z_index = -1
 position = Vector2(647, 195)
 
 [node name="Moeda" parent="Spike2" instance=ExtResource("7_htw5y")]
-position = Vector2(-497, 11)
+position = Vector2(-457, 16)
 
 [node name="Bau" parent="Spike2/Moeda" instance=ExtResource("8_htw5y")]
-position = Vector2(-58, 0)
+position = Vector2(-150, -2)
 
 [node name="Bau2" parent="Spike2/Moeda" instance=ExtResource("8_htw5y")]
 position = Vector2(1352, 0)
@@ -483,7 +484,7 @@ position = Vector2(1352, 0)
 position = Vector2(869, 168)
 
 [node name="Caranguejo" parent="." instance=ExtResource("10_x1v8p")]
-position = Vector2(1000, 182)
+position = Vector2(1120, 149)
 
 [node name="Hud" type="CanvasLayer" parent="."]
 
@@ -509,3 +510,6 @@ texture = ExtResource("13_p3kr7")
 [node name="RedBottle" type="Sprite2D" parent="."]
 position = Vector2(-108, 178)
 texture = ExtResource("14_powp0")
+
+[node name="BOSS" parent="." instance=ExtResource("15_p3kr7")]
+position = Vector2(1729, 163)

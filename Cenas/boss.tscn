@@ -1,5 +1,6 @@
-[gd_scene load_steps=48 format=3 uid="uid://bh2nmyba6o83"]
+[gd_scene load_steps=49 format=3 uid="uid://bh2nmyba6o83"]
 
+[ext_resource type="Script" uid="uid://bjdrm40c2mrpf" path="res://Scripts/boss.gd" id="1_a2e0b"]
 [ext_resource type="Texture2D" uid="uid://cxsg3462g7cwr" path="res://ASSETS 2/Sprites/6-Enemy-Whale/1-Idle/1.png" id="1_b53ye"]
 [ext_resource type="Texture2D" uid="uid://bcfjc8fn1p4kt" path="res://ASSETS 2/Sprites/6-Enemy-Whale/2-Run/1.png" id="2_a2e0b"]
 [ext_resource type="Texture2D" uid="uid://cnlbvkilde0mi" path="res://ASSETS 2/Sprites/6-Enemy-Whale/2-Run/2.png" id="3_mxhql"]
@@ -41,23 +42,6 @@
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_ap32w"]
 height = 50.0
 
-[sub_resource type="Animation" id="Animation_gi0is"]
-resource_name = "run"
-length = 1.4
-loop_mode = 1
-tracks/0/type = "value"
-tracks/0/imported = false
-tracks/0/enabled = true
-tracks/0/path = NodePath("Sprite2D:texture")
-tracks/0/interp = 1
-tracks/0/loop_wrap = true
-tracks/0/keys = {
-"times": PackedFloat32Array(0, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9, 1, 1.1, 1.2, 1.3, 1.4),
-"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
-"update": 1,
-"values": [ExtResource("2_a2e0b"), ExtResource("1_b53ye"), ExtResource("3_mxhql"), ExtResource("4_ykgeb"), ExtResource("5_ovqjc"), ExtResource("6_h6dxd"), ExtResource("7_o6ota"), ExtResource("8_1s6fu"), ExtResource("9_6520t"), ExtResource("10_xi86f"), ExtResource("11_7pipe"), ExtResource("12_4dtm1"), ExtResource("13_75kac"), ExtResource("14_wdk4a"), ExtResource("15_7l736")]
-}
-
 [sub_resource type="Animation" id="Animation_chvbj"]
 length = 0.001
 tracks/0/type = "value"
@@ -90,23 +74,6 @@ tracks/0/keys = {
 "values": [ExtResource("16_4o4y6"), ExtResource("17_7howp"), ExtResource("18_xupbt"), ExtResource("19_j8sjy"), ExtResource("20_rc2db"), ExtResource("21_6nw7o"), ExtResource("22_11ub2"), ExtResource("23_bwm3w"), ExtResource("24_yuxoh"), ExtResource("25_xx7he"), ExtResource("26_3ydct")]
 }
 
-[sub_resource type="Animation" id="Animation_7xuod"]
-resource_name = "hit"
-length = 0.7
-loop_mode = 1
-tracks/0/type = "value"
-tracks/0/imported = false
-tracks/0/enabled = true
-tracks/0/path = NodePath("Sprite2D:texture")
-tracks/0/interp = 1
-tracks/0/loop_wrap = true
-tracks/0/keys = {
-"times": PackedFloat32Array(0, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6),
-"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1),
-"update": 1,
-"values": [ExtResource("27_tv17g"), ExtResource("28_8txly"), ExtResource("29_ks0hn"), ExtResource("30_ifx8y"), ExtResource("31_48gcc"), ExtResource("32_fs6on"), ExtResource("33_8ujt5")]
-}
-
 [sub_resource type="Animation" id="Animation_7c37s"]
 resource_name = "death"
 length = 0.4
@@ -124,6 +91,40 @@ tracks/0/keys = {
 "values": [ExtResource("34_jko1l"), ExtResource("35_kd546"), ExtResource("36_1u8jb"), ExtResource("37_i6ldr")]
 }
 
+[sub_resource type="Animation" id="Animation_7xuod"]
+resource_name = "hit"
+length = 0.7
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite2D:texture")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1),
+"update": 1,
+"values": [ExtResource("27_tv17g"), ExtResource("28_8txly"), ExtResource("29_ks0hn"), ExtResource("30_ifx8y"), ExtResource("31_48gcc"), ExtResource("32_fs6on"), ExtResource("33_8ujt5")]
+}
+
+[sub_resource type="Animation" id="Animation_gi0is"]
+resource_name = "run"
+length = 1.4
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite2D:texture")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9, 1, 1.1, 1.2, 1.3, 1.4),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 1,
+"values": [ExtResource("2_a2e0b"), ExtResource("1_b53ye"), ExtResource("3_mxhql"), ExtResource("4_ykgeb"), ExtResource("5_ovqjc"), ExtResource("6_h6dxd"), ExtResource("7_o6ota"), ExtResource("8_1s6fu"), ExtResource("9_6520t"), ExtResource("10_xi86f"), ExtResource("11_7pipe"), ExtResource("12_4dtm1"), ExtResource("13_75kac"), ExtResource("14_wdk4a"), ExtResource("15_7l736")]
+}
+
 [sub_resource type="AnimationLibrary" id="AnimationLibrary_ojq3g"]
 _data = {
 &"RESET": SubResource("Animation_chvbj"),
@@ -135,7 +136,7 @@ _data = {
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_aqs6x"]
 radius = 20.0
-height = 66.0
+height = 72.0
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_2754h"]
 bg_color = Color(0.6, 0, 0.019607844, 1)
@@ -144,13 +145,16 @@ bg_color = Color(0.6, 0, 0.019607844, 1)
 bg_color = Color(0, 0.6, 0, 1)
 
 [node name="BOSS" type="CharacterBody2D" groups=["inimigo"]]
+collision_layer = 2
+collision_mask = 5
+script = ExtResource("1_a2e0b")
 
 [node name="Sprite2D" type="Sprite2D" parent="."]
 position = Vector2(0, 28)
 texture = ExtResource("1_b53ye")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="."]
-position = Vector2(-6, 43)
+position = Vector2(0, 43)
 rotation = 1.5707964
 shape = SubResource("CapsuleShape2D_ap32w")
 debug_color = Color(0.9490196, 0, 0.015686275, 0.41960785)
@@ -159,18 +163,18 @@ debug_color = Color(0.9490196, 0, 0.015686275, 0.41960785)
 libraries = {
 &"": SubResource("AnimationLibrary_ojq3g")
 }
-autoplay = "attack"
 
 [node name="AttackTimer" type="Timer" parent="."]
+wait_time = 1.2
+autostart = true
 
 [node name="MovementTimer" type="Timer" parent="."]
 
-[node name="AttackArea" type="Area2D" parent="."]
-position = Vector2(47, 4)
-collision_layer = 0
+[node name="AttackArea" type="Area2D" parent="." groups=["inimigo"]]
+position = Vector2(47, -1)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="AttackArea"]
-position = Vector2(-47, 29)
+position = Vector2(-47, 31)
 rotation = 1.5707964
 shape = SubResource("CapsuleShape2D_aqs6x")
 
@@ -184,3 +188,8 @@ theme_override_styles/fill = SubResource("StyleBoxFlat_4y44j")
 max_value = 50.0
 value = 50.0
 show_percentage = false
+
+[node name="RayCast2D" type="RayCast2D" parent="."]
+position = Vector2(0, 36)
+target_position = Vector2(-40, 25)
+collision_mask = 6
