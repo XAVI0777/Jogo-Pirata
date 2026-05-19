@@ -173,7 +173,6 @@ texture = ExtResource("2_vxom8")
 libraries = {
 &"": SubResource("AnimationLibrary_0f2et")
 }
-autoplay = "run"
 
 [node name="Ray" type="RayCast2D" parent="."]
 position = Vector2(0, -4)
@@ -199,8 +198,8 @@ max_value = 10.0
 value = 10.0
 show_percentage = false
 
-[connection signal="animation_finished" from="Animation" to="." method="_on_animation_animation_finished"]
 [connection signal="animation_finished" from="Animation" to="." method="_on_animation_finished"]
+[connection signal="animation_finished" from="Animation" to="." method="_on_animation_animation_finished"]
 [connection signal="body_entered" from="AttackArea" to="." method="_on_area_2d_body_entered"]
 [connection signal="body_entered" from="AttackArea" to="." method="_on_attack_area_body_entered"]
 [connection signal="body_exited" from="AttackArea" to="." method="_on_attack_area_body_exited"]
