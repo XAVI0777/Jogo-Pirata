@@ -40,7 +40,7 @@
 [ext_resource type="Texture2D" uid="uid://b7r4ctjybiq5d" path="res://ASSETS 2/Sprites/6-Enemy-Whale/11-Dead Ground/4.png" id="37_i6ldr"]
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_ap32w"]
-height = 50.0
+height = 114.0
 
 [sub_resource type="Animation" id="Animation_chvbj"]
 length = 0.001
@@ -135,8 +135,8 @@ _data = {
 }
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_aqs6x"]
-radius = 20.0
-height = 72.0
+radius = 57.0
+height = 248.0
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_2754h"]
 bg_color = Color(0.6, 0, 0.019607844, 1)
@@ -150,11 +150,12 @@ collision_mask = 5
 script = ExtResource("1_a2e0b")
 
 [node name="Sprite2D" type="Sprite2D" parent="."]
-position = Vector2(0, 28)
+position = Vector2(0, -9.536743e-07)
+scale = Vector2(2.367647, 2.0706522)
 texture = ExtResource("1_b53ye")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="."]
-position = Vector2(0, 43)
+position = Vector2(0, 33)
 rotation = 1.5707964
 shape = SubResource("CapsuleShape2D_ap32w")
 debug_color = Color(0.9490196, 0, 0.015686275, 0.41960785)
@@ -165,7 +166,7 @@ libraries = {
 }
 
 [node name="AttackTimer" type="Timer" parent="."]
-wait_time = 1.2
+wait_time = 0.213
 autostart = true
 
 [node name="MovementTimer" type="Timer" parent="."]
@@ -174,15 +175,15 @@ autostart = true
 position = Vector2(47, -1)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="AttackArea"]
-position = Vector2(-47, 31)
+position = Vector2(-47, 0.99999994)
 rotation = 1.5707964
 shape = SubResource("CapsuleShape2D_aqs6x")
 
 [node name="ProgressBar" type="ProgressBar" parent="."]
-offset_left = -34.0
-offset_top = -14.0
-offset_right = 47.0
-offset_bottom = -1.0
+offset_left = -41.0
+offset_top = -65.0
+offset_right = 40.0
+offset_bottom = -52.0
 theme_override_styles/background = SubResource("StyleBoxFlat_2754h")
 theme_override_styles/fill = SubResource("StyleBoxFlat_4y44j")
 max_value = 50.0
@@ -190,6 +191,6 @@ value = 50.0
 show_percentage = false
 
 [node name="RayCast2D" type="RayCast2D" parent="."]
-position = Vector2(0, 36)
-target_position = Vector2(-40, 25)
+position = Vector2(-63, 27)
+target_position = Vector2(-51, 27)
 collision_mask = 6

@@ -29,6 +29,8 @@ animations = [{
 size = Vector2(26, 4)
 
 [node name="Palmeira" type="AnimatedSprite2D"]
+position = Vector2(0.5, -3.5)
+scale = Vector2(1.015625, 1.109375)
 sprite_frames = SubResource("SpriteFrames_blciy")
 autoplay = "default"
 

@@ -1,7 +1,7 @@
 extends CharacterBody2D
 
 @export var vida_max = 50
-@export var dano = 2
+@export var dano = 7
 @export var speed = 120.0
 
 @onready var animation: AnimationPlayer = $AnimationPlayer

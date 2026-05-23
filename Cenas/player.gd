@@ -24,6 +24,9 @@ var levando_hit = false
 var is_dead = false
 var contador_de_moeda: int = 0
 
+# --- Inventário ---
+var has_sword: bool = false
+
 # Impede dano repetido no mesmo ataque
 var inimigos_atingidos := []
 
@@ -132,8 +135,9 @@ func aplicar_dano_ataque():
 			inimigos_atingidos.append(alvo_real)
 
 			if alvo_real.has_method("take_damage"):
-				alvo_real.take_damage(dano_ataque)
-				print("ACERTOU:", alvo_real.name)
+				var dano_final = dano_ataque * 2 if has_sword else dano_ataque
+				alvo_real.take_damage(dano_final)
+				print("ACERTOU:", alvo_real.name, " | Dano:", dano_final)
 
 
 func encontrar_alvo_com_dano(no: Node) -> Node:
@@ -210,3 +214,9 @@ func die():
 func coletaMoeda():
 	contador_de_moeda += 1
 	hud.text = "Moedas: " + str(contador_de_moeda)
+
+
+# --- Loja ---
+func get_sword() -> void:
+	has_sword = true
+	print("Espada comprada! Dano dobrado ativado.")

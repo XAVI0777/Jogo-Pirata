@@ -13,7 +13,7 @@
 [ext_resource type="Texture2D" uid="uid://b4kbes18gwy1b" path="res://Assetis/Palm Tree Island/Sprites/Objects/Chest/Chest Close 10.png" id="10_f67yg"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_t7jqm"]
-size = Vector2(28, 24)
+size = Vector2(33, 29)
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_xgeab"]
 animations = [{
@@ -54,7 +54,7 @@ animations = [{
 }]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_urg1r"]
-size = Vector2(30, 23.5)
+size = Vector2(33, 30)
 
 [node name="Bau" type="StaticBody2D" groups=["inimigo"]]
 collision_layer = 2
@@ -65,17 +65,18 @@ position = Vector2(37, -7)
 collision_layer = 0
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D"]
-position = Vector2(-36, 12)
+position = Vector2(-34.5, 9.5)
 shape = SubResource("RectangleShape2D_t7jqm")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+position = Vector2(0.9999994, -4.999999)
+scale = Vector2(1.125, 1.3142858)
 sprite_frames = SubResource("SpriteFrames_xgeab")
 animation = &"open"
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="."]
-position = Vector2(1, 4.25)
+position = Vector2(2.5, 1)
 shape = SubResource("RectangleShape2D_urg1r")
-disabled = true
 
 [node name="Timer" type="Timer" parent="."]
 

@@ -1,7 +1,7 @@
 extends CharacterBody2D
 
 const SPEED = 120.0 
-const DANO_INIMIGO = 3
+const DANO_INIMIGO = 4
 
 @onready var animation: AnimationPlayer = $Animation
 @onready var ray: RayCast2D = $Ray

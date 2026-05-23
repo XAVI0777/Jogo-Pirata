@@ -1,6 +1,7 @@
-[gd_scene load_steps=7 format=3 uid="uid://de8g86e2ktua8"]
+[gd_scene load_steps=8 format=3 uid="uid://de8g86e2ktua8"]
 
-[ext_resource type="Texture2D" uid="uid://muo2fr8fmj60" path="res://Assetis/Palm Tree Island/Sprites/Background/BG Image.png" id="1_qvse6"]
+[ext_resource type="Texture2D" uid="uid://7nurt71idif3" path="res://ASSETS 2/Sprites/8-Tile-Sets/qdzh_i0ng_210428.jpg" id="1_pq4jr"]
+[ext_resource type="Texture2D" uid="uid://jgrpe7el4djo" path="res://ASSETS 2/Sprites/8-Tile-Sets/Variations/2203_w026_n002_1497b_p1_1497.jpg" id="2_pq4jr"]
 [ext_resource type="Texture2D" uid="uid://bcgfmn2mgdwag" path="res://Assetis/Palm Tree Island/Sprites/Background/Water Reflect Big 01.png" id="4_2piij"]
 [ext_resource type="Texture2D" uid="uid://y461bxx8xlmi" path="res://Assetis/Palm Tree Island/Sprites/Background/Water Reflect Big 02.png" id="5_v64va"]
 [ext_resource type="Texture2D" uid="uid://dpf1fkpkbssua" path="res://Assetis/Palm Tree Island/Sprites/Background/Water Reflect Big 03.png" id="6_u1ybs"]
@@ -33,23 +34,28 @@ motion_scale = Vector2(0.3, 0.3)
 motion_mirroring = Vector2(1024, 0)
 
 [node name="Sprite2D" type="Sprite2D" parent="ParallaxLayer"]
-position = Vector2(1305, 371.00003)
-scale = Vector2(7.5520835, 5.7968755)
-texture = ExtResource("1_qvse6")
+position = Vector2(13.999817, 539.99994)
+scale = Vector2(0.98213434, 0.41889584)
+texture = ExtResource("1_pq4jr")
 
 [node name="agua" type="Node2D" parent="."]
 position = Vector2(-99, -873)
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="agua"]
-position = Vector2(1524.25, 1435.5)
-scale = Vector2(2.3382356, 4.3000016)
-sprite_frames = SubResource("SpriteFrames_1c5x3")
+position = Vector2(-87, 2971)
+scale = Vector2(2.6220586, 5.6499987)
 autoplay = "default"
-frame_progress = 0.2177989
 
 [node name="AnimatedSprite2D2" type="AnimatedSprite2D" parent="agua"]
-position = Vector2(268.25, 1432.375)
-scale = Vector2(2.3264706, 4.925003)
+position = Vector2(-1692.375, 2565.3499)
+scale = Vector2(11.5926485, -7.069999)
 sprite_frames = SubResource("SpriteFrames_1c5x3")
 autoplay = "default"
 frame_progress = 0.2891889
+
+[node name="ParallaxLayer2" type="ParallaxLayer" parent="."]
+
+[node name="Sprite2D" type="Sprite2D" parent="ParallaxLayer2"]
+position = Vector2(7737.2505, 350.4999)
+scale = Vector2(1.1369959, 0.65038645)
+texture = ExtResource("2_pq4jr")
