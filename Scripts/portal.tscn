@@ -1,0 +1,52 @@
+[gd_scene format=3 uid="uid://portal_pirata_xavi"]
+
+[ext_resource type="Script" path="res://Scripts/portal.gd" id="1_portal"]
+[ext_resource type="Texture2D" path="res://ASSETS 2/Sprites/7-Objects/2-Door/2-Opening/1.png" id="2_d1"]
+[ext_resource type="Texture2D" path="res://ASSETS 2/Sprites/7-Objects/2-Door/2-Opening/2.png" id="3_d2"]
+[ext_resource type="Texture2D" path="res://ASSETS 2/Sprites/7-Objects/2-Door/2-Opening/3.png" id="4_d3"]
+[ext_resource type="Texture2D" path="res://ASSETS 2/Sprites/7-Objects/2-Door/2-Opening/4.png" id="5_d4"]
+[ext_resource type="Texture2D" path="res://ASSETS 2/Sprites/7-Objects/2-Door/2-Opening/5.png" id="6_d5"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_portal"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_d1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_d2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_d3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_d4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_d5")
+}],
+"loop": true,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_portal"]
+radius = 92.0
+height = 190.0
+
+[node name="Portal" type="Node2D"]
+script = ExtResource("1_portal")
+
+[node name="Area2D" type="Area2D" parent="."]
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Area2D"]
+position = Vector2(71.5, 45)
+scale = Vector2(2.833, 1.937)
+sprite_frames = SubResource("SpriteFrames_portal")
+autoplay = "default"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D"]
+position = Vector2(69, 52)
+shape = SubResource("CapsuleShape2D_portal")
+
+[connection signal="body_entered" from="Area2D" to="." method="_on_area_2d_body_entered"]

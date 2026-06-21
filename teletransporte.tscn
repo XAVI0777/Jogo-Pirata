@@ -1,0 +1,53 @@
+[gd_scene load_steps=9 format=3 uid="uid://pkay68k5hx6i"]
+
+[ext_resource type="Script" uid="uid://cis8adr46aryh" path="res://Scripts/teletransporte.gd" id="1_tele"]
+[ext_resource type="Texture2D" uid="uid://c5pjoskb6hph7" path="res://ASSETS 2/Sprites/7-Objects/2-Door/2-Opening/1.png" id="2_d1"]
+[ext_resource type="Texture2D" uid="uid://o7nersuqgqmr" path="res://ASSETS 2/Sprites/7-Objects/2-Door/2-Opening/2.png" id="3_d2"]
+[ext_resource type="Texture2D" uid="uid://ce8gxtt52jjh8" path="res://ASSETS 2/Sprites/7-Objects/2-Door/2-Opening/3.png" id="4_d3"]
+[ext_resource type="Texture2D" uid="uid://boyo2of08x2s3" path="res://ASSETS 2/Sprites/7-Objects/2-Door/2-Opening/4.png" id="5_d4"]
+[ext_resource type="Texture2D" uid="uid://did5syutqtvd4" path="res://ASSETS 2/Sprites/7-Objects/2-Door/2-Opening/5.png" id="6_d5"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_tele"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_d1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_d2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_d3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_d4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_d5")
+}],
+"loop": true,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_tele"]
+radius = 48.0
+height = 96.0
+
+[node name="Teletransporte" type="Area2D"]
+script = ExtResource("1_tele")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+position = Vector2(12.5, 0)
+scale = Vector2(1.32, 1)
+sprite_frames = SubResource("SpriteFrames_tele")
+autoplay = "default"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(14, 0)
+shape = SubResource("CapsuleShape2D_tele")
+
+[node name="Destino" type="Marker2D" parent="."]
+position = Vector2(1490, -303)
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]
